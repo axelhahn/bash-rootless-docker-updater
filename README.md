@@ -139,7 +139,7 @@ export DOCKER_HOST=unix:///run/user/1000/docker.sock
 
 ### Up to date message
 
-If you start the script again it shows an up to date message an aborts.
+If you start the script again it shows an up to date message and stops with exitcode 0.
 
 ```txt
 ./update-rootless-docker.sh
