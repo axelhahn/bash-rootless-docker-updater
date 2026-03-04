@@ -21,14 +21,40 @@ What happens:
 * If version check detects an up to date version then it stops with a friendly message
 * If a minor version update is available, it will stop rootless docker service and install the current version
 
+### Show help
+
+You can show the help by running the script with the `--help` flag.
+
+```txt
+./update-rootless-docker.sh -h
+
+-----=====#####|  AXELS SMART UPDATER FOR ROOTLESS DOCKER  v0.2  |#####=====------
+
+
+This script updates your docker rootless installation.
+
+   👤 Author: Axel Hahn
+   🧾 Source: https://github.com/axelhahn/bash-rootless-docker-updater
+   📜 License: GNU GPL 3.0
+
+
+👉 SYNTAX: 
+       update-rootless-docker.sh [OPTIONS]
+
+🔹 OPTIONS:
+       -f|--force   force update; reinstall current version
+       -h|--help    show this help and exit
+
+```
+
 ### Performing Update
+
+Just call the script without parameter.
 
 ```txt
 ./update-rootless-docker.sh 
 
-
-   =====|  AXELS SMART UPDATER FOR ROOTLESS DOCKER  v0.1  |=====
-
+-----=====#####|  AXELS SMART UPDATER FOR ROOTLESS DOCKER  v0.2  |#####=====------
 
 INFO: Downloading eol_check.sh...
 ⚠️ Docker Engine v20.10.14: Update with new major version is available: '28.4.0'.
@@ -135,6 +161,13 @@ export PATH=/home/axel/bin:$PATH
 [INFO] Some applications may require the following environment variable too:
 export DOCKER_HOST=unix:///run/user/1000/docker.sock
 
+
+✨ DONE!
+
+INFO: current version and service state:
+Docker version 29.2.1, build a5c7197
+Active: active (running) since Wed 2026-03-04 23:22:10 CET; 3s ago
+
 ```
 
 ### Up to date message
@@ -144,12 +177,10 @@ If you start the script again it shows an up to date message and stops with exit
 ```txt
 ./update-rootless-docker.sh
 
+-----=====#####|  AXELS SMART UPDATER FOR ROOTLESS DOCKER  v0.2  |#####=====------
 
-   =====|  AXELS SMART UPDATER FOR ROOTLESS DOCKER  v0.1  |=====
 
-
-INFO: Downloading eol_check.sh...
-✅ Docker Engine v28.4.0: You are up to date.
+✅ Docker Engine v29.2.1: You are up to date.
    OK, your version is maintained.
 
    Nothing to do :-)
